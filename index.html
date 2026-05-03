@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimba Sabah | Eco Retreat & Campsite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        earth: {
+                            50: '#F9F7F2',
+                            100: '#F2EDE4',
+                            200: '#E5D9C5',
+                            600: '#8C7355',
+                            800: '#4A3F35',
+                            950: '#1C1917',
+                        },
+                        clay: '#B36A32',
+                    },
+                    fontFamily: {
+                        serif: ['DM Serif Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .parallax-bg { background-attachment: fixed; background-position: center; background-size: cover; }
+        #mobileMenu { transition: all 0.3s ease-in-out; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-earth-50 text-earth-950 font-sans selection:bg-clay selection:text-white overflow-x-hidden">
+
+    <!-- WHATSAPP FLOATING -->
+    <a href="https://wa.me/60199876843" class="fixed bottom-6 right-6 z-[100] bg-earth-950 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-all md:bottom-10 md:right-10">
+        <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
+    </a>
+
+    <!-- NAVIGATION -->
+    <nav class="absolute top-0 left-0 w-full z-50 px-4 md:px-12 py-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Desktop Left Links -->
+            <div class="hidden md:flex items-center gap-8 text-[10px] font-bold uppercase tracking-[0.2em] text-white">
+                <a href="#about" class="hover:text-clay transition">Tentang Kami</a>
+                <a href="#activities" class="hover:text-clay transition">Aktiviti</a>
+            </div>
+
+            <!-- Logo (Always Centered on Desktop, Left on Mobile for balance) -->
+            <div class="md:absolute md:left-1/2 md:-translate-x-1/2">
+                <a href="#" class="transition hover:opacity-80">
+                    <img src="https://static.vecteezy.com/system/resources/previews/005/371/433/non_2x/camping-logo-adventure-logo-vector.jpg" 
+                         alt="Logo" 
+                         class="h-12 md:h-20 w-auto object-contain mix-blend-multiply rounded-full bg-white">
+                </a>
+            </div>
+            
+            <!-- Desktop Right Links -->
+            <div class="flex items-center gap-4 md:gap-8">
+                <div class="hidden md:flex items-center gap-8 text-[10px] font-bold uppercase tracking-[0.2em] text-white">
+                    <a href="#gallery" class="hover:text-clay transition">Galeri</a>
+                    <a href="#booking" class="hover:text-clay transition">Tempahan</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white p-2">
+                    <i id="menuIcon" class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobileMenu" class="absolute top-full left-4 right-4 mt-2 bg-white rounded-2xl shadow-2xl overflow-hidden max-h-0 opacity-0 pointer-events-none md:hidden transition-all duration-300">
+                <div class="p-8 flex flex-col gap-6 text-center">
+                    <a href="#about" class="text-xs font-bold uppercase tracking-widest text-earth-800">Tentang Kami</a>
+                    <a href="#activities" class="text-xs font-bold uppercase tracking-widest text-earth-800">Aktiviti</a>
+                    <a href="#gallery" class="text-xs font-bold uppercase tracking-widest text-earth-800">Galeri</a>
+                    <a href="#booking" class="text-xs font-bold uppercase tracking-widest text-earth-800">Tempahan</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <div id="hero-carousel" class="absolute inset-0 z-0">
+            <div class="carousel-item absolute inset-0 opacity-100 transition-opacity duration-1000">
+                <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1920" class="w-full h-full object-cover">
+            </div>
+            <div class="carousel-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1920" class="w-full h-full object-cover">
+            </div>
+            <div class="carousel-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1920" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 bg-black/50"></div>
+        </div>
+        
+        <div class="relative z-10 text-center text-white max-w-5xl px-6">
+            <h1 class="text-4xl sm:text-5xl md:text-7xl lg:text-[6.5rem] font-serif leading-[1.1] mb-6 drop-shadow-2xl">
+                Lari dari kota & <br class="hidden sm:block">
+                <span class="italic text-earth-100">temui jiwa anda.</span>
+            </h1>
+            <p class="text-xs md:text-lg font-light tracking-[0.1em] opacity-90 mb-10 max-w-xl mx-auto">
+                Pengalaman perkhemahan eksklusif di tengah belantara Sabah yang mendamaikan.
+            </p>
+            <a href="#booking" class="inline-block bg-white text-earth-950 px-8 py-4 md:px-10 md:py-5 rounded-full font-bold text-[10px] md:text-[11px] uppercase tracking-widest hover:bg-clay hover:text-white transition-all transform hover:scale-105 shadow-xl">
+                Rancang Percutian
+            </a>
+        </div>
+
+        <div class="absolute bottom-10 flex gap-4 z-20">
+            <button onclick="currentIdx(0)" class="p-2"><div class="dot w-2 h-2 rounded-full bg-white opacity-100"></div></button>
+            <button onclick="currentIdx(1)" class="p-2"><div class="dot w-2 h-2 rounded-full bg-white opacity-30"></div></button>
+            <button onclick="currentIdx(2)" class="p-2"><div class="dot w-2 h-2 rounded-full bg-white opacity-30"></div></button>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="py-20 md:py-32 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-serif leading-tight">Kami cipta memori perkhemahan yang tiada tandingan.</h2>
+            <p class="text-earth-600 leading-relaxed font-light text-base md:text-lg italic">
+                "Bukan sekadar tapak khemah, tapi sebuah pelarian. Dari bunyi desiran air sungai hingga ke kerdipan bintang di langit malam."
+            </p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+            <div class="border border-earth-200 p-6 rounded-3xl text-center hover:bg-white hover:shadow-xl transition duration-500">
+                <div class="text-2xl md:text-4xl font-serif mb-2 text-clay">12+</div>
+                <div class="text-[9px] font-bold uppercase tracking-widest opacity-60">Tapak Zon</div>
+            </div>
+            <div class="border border-earth-200 p-6 rounded-3xl text-center hover:bg-white hover:shadow-xl transition duration-500">
+                <div class="text-2xl md:text-4xl font-serif mb-2 text-clay">100%</div>
+                <div class="text-[9px] font-bold uppercase tracking-widest opacity-60">Udara Segar</div>
+            </div>
+            <div class="border border-earth-200 p-6 rounded-3xl text-center hover:bg-white hover:shadow-xl transition duration-500">
+                <div class="text-2xl md:text-4xl font-serif mb-2 text-clay">5k+</div>
+                <div class="text-[9px] font-bold uppercase tracking-widest opacity-60">Pengunjung</div>
+            </div>
+            <div class="border border-earth-200 p-6 rounded-3xl text-center hover:bg-white hover:shadow-xl transition duration-500">
+                <div class="text-2xl md:text-4xl font-serif mb-2 text-clay">A+</div>
+                <div class="text-[9px] font-bold uppercase tracking-widest opacity-60">Kebersihan</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ACTIVITIES SECTION -->
+    <section id="activities" class="py-20 md:py-32 px-6 max-w-7xl mx-auto bg-white rounded-[2rem] md:rounded-[3rem] shadow-sm">
+        <div class="text-center mb-12 md:mb-20">
+            <span class="text-[10px] font-bold tracking-[0.4em] uppercase text-clay block mb-4">Nikmati Suasana</span>
+            <h2 class="text-3xl md:text-5xl font-serif">Aktiviti Menarik</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
+            <!-- Activity Card -->
+            <div class="bg-earth-50 rounded-[2.5rem] overflow-hidden group border border-earth-100 flex flex-col">
+                <div class="h-60 md:h-72 overflow-hidden relative">
+                    <img src="https://wisataliburan.id/datacontent/membuat-api-unggun-wisata-liburan.jpg" alt="Unggun Api" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-5 left-5 w-10 h-10 bg-white/90 backdrop-blur rounded-xl flex items-center justify-center text-clay shadow-sm">
+                        <i class="fas fa-fire-alt"></i>
+                    </div>
+                </div>
+                <div class="p-8 md:p-10 flex-grow">
+                    <h4 class="text-2xl font-serif mb-3">Unggun Api</h4>
+                    <p class="text-sm text-earth-600 leading-relaxed font-light">Hangatkan malam anda dengan ceritera di sekeliling api. Kami sediakan kayu api berkualiti.</p>
+                </div>
+            </div>
+
+            <div class="bg-earth-50 rounded-[2.5rem] overflow-hidden group border border-earth-100 flex flex-col">
+                <div class="h-60 md:h-72 overflow-hidden relative">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/057/923/688/small/early-morning-fishing-gear-on-a-cool-misty-lake-shore-surrounded-by-lush-trees-photo.jpg" alt="Memancing" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-5 left-5 w-10 h-10 bg-white/90 backdrop-blur rounded-xl flex items-center justify-center text-clay shadow-sm">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                </div>
+                <div class="p-8 md:p-10 flex-grow">
+                    <h4 class="text-2xl font-serif mb-3">Santai Memancing</h4>
+                    <p class="text-sm text-earth-600 leading-relaxed font-light">Luangkan masa dengan hobi kegemaran di tepian sungai yang jernih dan mendamaikan.</p>
+                </div>
+            </div>
+
+            <div class="bg-earth-50 rounded-[2.5rem] overflow-hidden group border border-earth-100 flex flex-col">
+                <div class="h-60 md:h-72 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600" alt="BBQ Night" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-5 left-5 w-10 h-10 bg-white/90 backdrop-blur rounded-xl flex items-center justify-center text-clay shadow-sm">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                </div>
+                <div class="p-8 md:p-10 flex-grow">
+                    <h4 class="text-2xl font-serif mb-3">BBQ & Grill</h4>
+                    <p class="text-sm text-earth-600 leading-relaxed font-light">Tiada campsite lengkap tanpa hidangan bakar. Pit BBQ disediakan untuk kegunaan anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. GALLERY SECTION -->
+    <section id="gallery" class="py-20 md:py-32 bg-earth-950 text-white mt-12 md:mt-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-[10px] font-bold tracking-[0.5em] uppercase text-clay block mb-3">Lensa Rimba</span>
+                <h2 class="text-3xl md:text-5xl font-serif">Galeri Kami</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="h-64 md:h-80 rounded-[2rem] overflow-hidden"><img src="https://theexpertcamper.co.uk/wp-content/uploads/2024/06/how-to-keep-your-campsite-clean-and-organized-Ag.jpeg" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                <div class="h-64 md:h-80 rounded-[2rem] overflow-hidden"><img src="https://static.vecteezy.com/system/resources/thumbnails/003/410/579/small/camping-tent-with-bonfire-in-the-green-field-meadow-photo.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                <div class="h-64 md:h-80 rounded-[2rem] overflow-hidden"><img src="https://www.novaparks.com/sites/default/files/styles/scale_1440/public/2025-04/PohickBayCampgroundsSmall20240807-NP-45.jpg?itok=Tp06Dp4F" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                <div class="h-64 md:h-80 rounded-[2rem] overflow-hidden"><img src="https://lh3.googleusercontent.com/p/AF1QipOtfswxEIzSZU0NTrX4-Y8WhxZMSTMRo4GM5wOs=s1360-w1360-h1020" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BOOKING SECTION -->
+    <section id="booking" class="py-20 md:py-32 px-4 max-w-7xl mx-auto">
+        <div class="bg-earth-950 rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-20 text-white flex flex-col lg:flex-row gap-12 items-center relative overflow-hidden">
+            <div class="lg:w-1/2 z-10">
+                <h2 class="text-3xl md:text-6xl font-serif mb-8 leading-tight">Sedia untuk bermalam di bawah bintang?</h2>
+                <div class="space-y-6 opacity-80 text-sm md:text-base">
+                    <p><i class="fas fa-clock text-clay mr-3"></i> Check-in: 14:00 | Check-out: 12:00</p>
+                    <p><i class="fas fa-trash text-clay mr-3"></i> Sila bawa balik sampah anda</p>
+                    <p><i class="fas fa-moon text-clay mr-3"></i> Waktu Tenang: Selepas 11:00 PM</p>
+                </div>
+            </div>
+
+            <div class="lg:w-1/2 w-full bg-white rounded-[2rem] p-8 md:p-12 text-earth-950 z-10">
+                <h3 class="text-xl md:text-2xl font-serif mb-8 text-center">Borang Tempahan</h3>
+                <form class="space-y-4">
+                    <div>
+                        <label class="text-[9px] font-bold uppercase tracking-widest opacity-40 ml-4 mb-2 block">Nama Penuh</label>
+                        <input type="text" id="name" placeholder="Nama anda" class="w-full p-4 border border-earth-100 rounded-2xl text-sm focus:outline-none focus:border-clay bg-earth-50">
+                    </div>
+                    <div>
+                        <label class="text-[9px] font-bold uppercase tracking-widest opacity-40 ml-4 mb-2 block">Tarikh</label>
+                        <input type="text" id="dates" placeholder="Contoh: 12 - 14 Mei" class="w-full p-4 border border-earth-100 rounded-2xl text-sm focus:outline-none focus:border-clay bg-earth-50">
+                    </div>
+                    <div>
+                        <label class="text-[9px] font-bold uppercase tracking-widest opacity-40 ml-4 mb-2 block">Bilangan Pax</label>
+                        <input type="number" id="pax" placeholder="Bilangan orang" class="w-full p-4 border border-earth-100 rounded-2xl text-sm focus:outline-none focus:border-clay bg-earth-50">
+                    </div>
+                    <button type="button" onclick="sendToWhatsApp()" class="w-full bg-clay text-white py-5 rounded-2xl font-bold text-[10px] uppercase tracking-[0.2em] shadow-lg mt-4 hover:bg-earth-950 transition-all">
+                        Hantar Tempahan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. LOCATION -->
+    <section id="location" class="py-20 md:py-32 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="h-[350px] md:h-[500px] rounded-[2.5rem] overflow-hidden order-2 lg:order-1 border border-earth-200">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15873.344074211144!2d116.416805!3d5.94825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x323b397089476657%3A0x7d013f9c64b63e80!2sMount%20Kinabalu!5e0!3m2!1sen!2smy!4v1700000000000!5m2!1sen!2smy" class="w-full h-full grayscale hover:grayscale-0 transition-all duration-700" loading="lazy"></iframe>
+            </div>
+            <div class="order-1 lg:order-2 lg:pl-10 text-center lg:text-left">
+                <span class="text-[10px] font-bold tracking-[0.4em] uppercase text-clay block mb-4">Akses & Lokasi</span>
+                <h2 class="text-3xl md:text-5xl font-serif mb-6">Cara ke sini.</h2>
+                <p class="text-earth-600 mb-8 leading-relaxed font-light text-sm md:text-base">
+                    Laluan masuk 1km terakhir adalah jalan berbatu. Pandu perlahan untuk keselesaan kenderaan anda.
+                </p>
+                <a href="#" class="inline-block bg-earth-950 text-white px-8 py-4 rounded-xl text-[10px] font-bold tracking-widest hover:bg-clay transition">BUKA GOOGLE MAPS</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-earth-950 text-white/30 text-center px-6">
+        <h2 class="text-xl font-serif text-white/20 mb-6 tracking-widest uppercase">Rimba Sabah</h2>
+        <p class="text-[9px] font-bold uppercase tracking-[0.4em]">© 2026 RIMBA ECO RETREAT • BUILT BY CODEXVIII</p>
+    </footer>
+
+    <script>
+        // Form & WhatsApp Logic
+        function sendToWhatsApp() {
+            const name = document.getElementById('name').value;
+            const dates = document.getElementById('dates').value;
+            const pax = document.getElementById('pax').value;
+            if(!name || !dates || !pax) return alert("Sila isi semua maklumat.");
+            const msg = `Salam Rimba Sabah! Saya nak buat tempahan:%0A%0ANama: ${name}%0ATarikh: ${dates}%0APax: ${pax}`;
+            window.open(`https://wa.me/60199876843?text=${msg}`, '_blank');
+        }
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobileMenu.classList.contains('opacity-100');
+            if (!isOpen) {
+                mobileMenu.classList.remove('max-h-0', 'opacity-0', 'pointer-events-none');
+                mobileMenu.classList.add('max-h-[500px]', 'opacity-100', 'pointer-events-auto');
+                menuIcon.classList.replace('fa-bars', 'fa-times');
+            } else {
+                mobileMenu.classList.add('max-h-0', 'opacity-0', 'pointer-events-none');
+                mobileMenu.classList.remove('max-h-[500px]', 'opacity-100', 'pointer-events-auto');
+                menuIcon.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // Carousel Logic
+        const slides = document.querySelectorAll('.carousel-item');
+        const dots = document.querySelectorAll('.dot');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('opacity-100', i === index);
+                slide.classList.toggle('opacity-0', i !== index);
+                dots[i].classList.toggle('opacity-100', i === index);
+                dots[i].classList.toggle('opacity-30', i !== index);
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        function currentIdx(index) {
+            currentSlide = index;
+            showSlide(currentSlide);
+        }
+
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+</html>
